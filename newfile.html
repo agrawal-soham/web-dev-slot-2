@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome | Simple Website</title>
+  <style>
+    :root {
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #667085;
+      --primary: #5964ff;
+      --primary-dark: #454ed1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #e8ebff 0, transparent 32rem),
+        var(--background);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 32px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 15px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      max-width: 1100px;
+      min-height: calc(100vh - 90px);
+      margin: 0 auto;
+      padding: 32px;
+    }
+
+    .content {
+      max-width: 520px;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.02;
+      letter-spacing: -3px;
+    }
+
+    .description {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 10px;
+      color: #ffffff;
+      background: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 12px 24px rgba(89, 100, 255, 0.22);
+    }
+
+    .button:hover {
+      background: var(--primary-dark);
+    }
+
+    .visual {
+      display: grid;
+      place-items: center;
+    }
+
+    .card {
+      width: min(410px, 90%);
+      padding: 22px;
+      border: 1px solid rgba(23, 32, 51, 0.06);
+      border-radius: 24px;
+      background: var(--surface);
+      box-shadow: 0 24px 60px rgba(44, 52, 79, 0.12);
+      transform: rotate(2deg);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      height: 42px;
+      margin-bottom: 18px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #dfe3ec;
+    }
+
+    .dot:first-child {
+      background: #ff8c82;
+    }
+
+    .dot:nth-child(2) {
+      background: #ffd36a;
+    }
+
+    .dot:nth-child(3) {
+      background: #72d7a1;
+    }
+
+    .shape {
+      height: 220px;
+      border-radius: 16px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.25), transparent),
+        linear-gradient(135deg, #8790ff, #5964ff);
+    }
+
+    @media (max-width: 760px) {
+      nav {
+        display: none;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+        gap: 48px;
+        min-height: auto;
+        padding-top: 64px;
+        padding-bottom: 64px;
+        text-align: center;
+      }
+
+      .content {
+        margin: 0 auto;
+      }
+
+      h1 {
+        letter-spacing: -2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">Bright.</a>
+    <nav aria-label="Main navigation">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content">
+      <p class="eyebrow">Welcome</p>
+      <h1>Ideas start here.</h1>
+      <p class="description">
+        A simple, clean place to share ideas and build something great.
+        Designed for a clear and comfortable viewing experience.
+      </p>
+      <a class="button" href="#">Get started</a>
+    </section>
+
+    <section class="visual" aria-label="Decorative preview">
+      <div class="card">
+        <div class="card-header" aria-hidden="true">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <div class="shape"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
